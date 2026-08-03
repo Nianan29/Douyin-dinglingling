@@ -1,0 +1,119 @@
+{
+  "version": "2.0",
+  "application": {
+    "name": "抖音直播伴侣监控",
+    "startOnBoot": false,
+    "startMinimized": false,
+    "closeToTray": true,
+    "language": "zh-CN"
+  },
+  "capture": {
+    "preferredBackend": "auto",
+    "fallbackOrder": ["WGC", "DXGI", "PrintWindow", "BitBlt"],
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "colorFormat": "Bgra32",
+    "maxRetries": 3,
+    "retryIntervalMs": 500,
+    "frequency": {
+      "normalMs": 1000,
+      "suspiciousMs": 200,
+      "confirmedMs": 2000
+    }
+  },
+  "recognition": {
+    "ocrEngine": "PaddleOCR_ONNX",
+    "ocrDevice": "auto",
+    "ocrKeywords": [
+      "直播已断开",
+      "请重新开播",
+      "内容审核",
+      "版本更新",
+      "网络异常",
+      "账号异常",
+      "已停止直播",
+      "请重新登录"
+    ],
+    "templateMatchThreshold": 0.85,
+    "multiFrameConfirmCount": 3,
+    "roiRegions": [
+      {
+        "name": "弹窗主体区",
+        "x": 200,
+        "y": 150,
+        "width": 1520,
+        "height": 780,
+        "ruleType": "ocr"
+      }
+    ]
+  },
+  "alert": {
+    "coolDownSeconds": 300,
+    "maxRetries": 3,
+    "retryIntervalsMs": [10000, 30000, 60000],
+    "screenshotHistoryCount": 5,
+    "queueCapacity": 100,
+    "queueOverflowPolicy": "DropOldest"
+  },
+  "push": {
+    "channels": [
+      {
+        "name": "企业微信",
+        "type": "wecom_bot",
+        "webhookUrl": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_KEY_HERE",
+        "enabled": false,
+        "priority": 1
+      },
+      {
+        "name": "自定义WebHook",
+        "type": "webhook",
+        "url": "https://example.com/webhook",
+        "method": "POST",
+        "headers": {
+          "Authorization": "Bearer YOUR_TOKEN"
+        },
+        "enabled": false,
+        "priority": 2
+      },
+      {
+        "name": "阿里云电话通知 (TTS)",
+        "type": "aliyun_vms",
+        "_comment": "阿里云语音服务,告警时拨打手机并TTS播报。需要先在阿里云控制台开通语音通信、申请号码池、申请并审核TTS模板,然后用RAM子账号AccessKey填入下面字段。详见README。",
+        "accessKeyId": "LTAI_YOUR_RAM_ACCESS_KEY_ID",
+        "accessKeySecret": "YOUR_RAM_ACCESS_KEY_SECRET",
+        "calledShowNumber": "057188xxxxxx",
+        "calledNumber": "13xxxxxxxxx",
+        "ttsCode": "TTS_2xxxxxxx",
+        "ttsParam": "{\"alertType\":\"${alertType}\"}",
+        "enabled": false,
+        "priority": 0
+      }
+    ]
+  },
+  "watchdog": {
+    "heartbeatTimeoutSeconds": 15,
+    "cpuWarningThreshold": 80,
+    "cpuCircuitBreakerDurationSeconds": 60,
+    "memoryWarningThresholdMB": 500,
+    "gdiWarningThreshold": 1000,
+    "healthCheckIntervalSeconds": 5
+  },
+  "logging": {
+    "minimumLevel": "Information",
+    "filePath": "./logs/",
+    "maxFileSizeMB": 100,
+    "maxRetentionDays": 7,
+    "enableCrashDump": true
+  },
+  "windows": [
+    {
+      "id": "douyin_live_01",
+      "processName": "抖音直播伴侣",
+      "windowTitlePattern": "抖音直播伴侣.*",
+      "rules": ["live_disconnected", "content_review"],
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DouyinMonitor.Shared\DouyinMonitor.Shared.csproj" />
+    <ProjectReference Include="..\DouyinMonitor.ConfigService\DouyinMonitor.ConfigService.csproj" />
+    <ProjectReference Include="..\DouyinMonitor.LogService\DouyinMonitor.LogService.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

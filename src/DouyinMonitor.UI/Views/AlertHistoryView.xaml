@@ -1,0 +1,34 @@
+<UserControl x:Class="DouyinMonitor.UI.Views.AlertHistoryView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="400" d:DesignWidth="700">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="📋 告警历史" FontSize="22" FontWeight="Bold" Margin="0,0,0,16"/>
+
+        <ListView Grid.Row="1" ItemsSource="{Binding Alerts}"
+                  ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="时间" Width="150" DisplayMemberBinding="{Binding Timestamp, StringFormat='{}{0:yyyy-MM-dd HH:mm:ss}'}"/>
+                    <GridViewColumn Header="类型" Width="140" DisplayMemberBinding="{Binding AlertTitle}"/>
+                    <GridViewColumn Header="置信度" Width="80" DisplayMemberBinding="{Binding Confidence, StringFormat='{}{0:P1}'}"/>
+                    <GridViewColumn Header="窗口" Width="180" DisplayMemberBinding="{Binding WindowTitle}"/>
+                    <GridViewColumn Header="详情" Width="200" DisplayMemberBinding="{Binding AlertDetail}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <TextBlock Grid.Row="1" Text="暂无告警记录"
+                   Visibility="{Binding Alerts.Count, Converter={StaticResource BoolToVisibility}}"
+                   Foreground="Gray" FontSize="14" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Grid>
+</UserControl>

@@ -1,0 +1,45 @@
+# ---- .NET Build artifacts ----
+bin/
+obj/
+publish/
+*.dll
+*.pdb
+*.exe
+!templates/*
+
+# ---- Visual Studio ----
+.vs/
+*.user
+*.suo
+*.ilk
+*.lib
+
+# ---- Runtime data (user-specific) ----
+logs/
+screenshots/
+dumps/
+push_debug.log
+*.log
+
+# ---- Local config (contains real credentials) ----
+config.json
+# Keep config.example.json in repo as the template
+
+# ---- Backups & archives ----
+*.rar
+*.zip
+*.7z
+*.bak
+
+# ---- OS junk ----
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ---- Test/coverage ----
+TestResults/
+coverage/
+*.trx
+
+# ---- WPF temp project files ----
+*_wpftmp.csproj

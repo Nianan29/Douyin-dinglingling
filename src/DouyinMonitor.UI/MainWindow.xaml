@@ -1,0 +1,48 @@
+<Window x:Class="DouyinMonitor.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="🎬 抖音直播伴侣监控 v1.0" Height="650" Width="900"
+        MinHeight="500" MinWidth="700"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Navigation Bar -->
+        <Border Grid.Row="0" Background="#2D2D30" Padding="8">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="🎬 抖音直播伴侣监控" Foreground="White"
+                           FontSize="18" FontWeight="Bold" VerticalAlignment="Center" Margin="8,0,20,0"/>
+
+                <Button x:Name="BtnDashboard" Content="📊 仪表盘" Height="40" Margin="2" Padding="16,0" FontSize="14" Click="BtnDashboard_Click"/>
+                <Button x:Name="BtnWindowSelector" Content="➕ 选择窗口" Height="40" Margin="2" Padding="16,0" FontSize="14" Click="BtnWindowSelector_Click"/>
+                <Button x:Name="BtnSettings" Content="⚙ 设置" Height="40" Margin="2" Padding="16,0" FontSize="14" Click="BtnSettings_Click"/>
+                <Button x:Name="BtnAlertHistory" Content="📋 告警历史" Height="40" Margin="2" Padding="16,0" FontSize="14" Click="BtnAlertHistory_Click"/>
+
+                <Rectangle Width="1" Fill="Gray" Margin="20,6"/>
+
+                <Button x:Name="BtnToggleMonitor" Content="▶ 开始监控" Height="40" Margin="2" Padding="16,0" FontSize="14" Click="BtnToggleMonitor_Click"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Content Area -->
+        <ContentControl x:Name="ContentArea" Grid.Row="1"/>
+
+        <!-- Status Bar -->
+        <Border Grid.Row="2" Background="#007ACC" Padding="8,4">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock x:Name="TxtStatus" Text="就绪" Foreground="White" FontSize="12"/>
+                <TextBlock x:Name="TxtFrames" Foreground="White" FontSize="12" Margin="20,0,0,0" Text="帧数: 0"/>
+                <TextBlock x:Name="TxtAlerts" Foreground="White" FontSize="12" Margin="20,0,0,0" Text="告警: 0"/>
+                <TextBlock x:Name="TxtAlertInfo" Foreground="White" FontSize="12" Margin="20,0,0,0" Text="无告警"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

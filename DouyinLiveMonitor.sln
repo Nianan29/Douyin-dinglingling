@@ -1,0 +1,106 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{39DA4453-975E-4095-86D1-E21F808B30AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.Shared", "src\DouyinMonitor.Shared\DouyinMonitor.Shared.csproj", "{F6B35F93-64DC-40BA-84B6-904D1C1485B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.ConfigService", "src\DouyinMonitor.ConfigService\DouyinMonitor.ConfigService.csproj", "{7B4D475F-7801-4B75-8BE9-7B13309B6D47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.LogService", "src\DouyinMonitor.LogService\DouyinMonitor.LogService.csproj", "{AB323D76-A55B-4BA0-B044-7CF9F54672DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.CaptureEngine", "src\DouyinMonitor.CaptureEngine\DouyinMonitor.CaptureEngine.csproj", "{8F7AD794-BB80-46FD-99D4-424C631BBF1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.RecognitionEngine", "src\DouyinMonitor.RecognitionEngine\DouyinMonitor.RecognitionEngine.csproj", "{A833309C-0A98-4F6B-B15F-5C8F9BEC30F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.AlertEngine", "src\DouyinMonitor.AlertEngine\DouyinMonitor.AlertEngine.csproj", "{318EF75B-BC8A-4213-B87C-1B1175C047CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.PushService", "src\DouyinMonitor.PushService\DouyinMonitor.PushService.csproj", "{7E9A494C-0188-4C71-8DE6-48A358805FCF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.WatchDog", "src\DouyinMonitor.WatchDog\DouyinMonitor.WatchDog.csproj", "{80335497-70F4-4A6F-B0E8-E58D84B71D69}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.Core", "src\DouyinMonitor.Core\DouyinMonitor.Core.csproj", "{62C0D279-C04A-41C1-A478-441C3E2271BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.UI", "src\DouyinMonitor.UI\DouyinMonitor.UI.csproj", "{4B0565FB-F1BF-459A-9B5B-EE1C3EA625EC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D1FA2C5C-8209-4DF4-829E-21622F3A080A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.UnitTests", "tests\DouyinMonitor.UnitTests\DouyinMonitor.UnitTests.csproj", "{6C0DF664-6F2E-4AE7-BFCE-3761DB977770}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DouyinMonitor.WeChatAutomation", "src\DouyinMonitor.WeChatAutomation\DouyinMonitor.WeChatAutomation.csproj", "{5BF70C09-0328-4A27-A2C7-73F1E5B9DE24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F6B35F93-64DC-40BA-84B6-904D1C1485B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6B35F93-64DC-40BA-84B6-904D1C1485B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6B35F93-64DC-40BA-84B6-904D1C1485B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6B35F93-64DC-40BA-84B6-904D1C1485B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B4D475F-7801-4B75-8BE9-7B13309B6D47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B4D475F-7801-4B75-8BE9-7B13309B6D47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B4D475F-7801-4B75-8BE9-7B13309B6D47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B4D475F-7801-4B75-8BE9-7B13309B6D47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB323D76-A55B-4BA0-B044-7CF9F54672DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB323D76-A55B-4BA0-B044-7CF9F54672DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB323D76-A55B-4BA0-B044-7CF9F54672DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB323D76-A55B-4BA0-B044-7CF9F54672DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F7AD794-BB80-46FD-99D4-424C631BBF1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F7AD794-BB80-46FD-99D4-424C631BBF1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F7AD794-BB80-46FD-99D4-424C631BBF1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F7AD794-BB80-46FD-99D4-424C631BBF1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A833309C-0A98-4F6B-B15F-5C8F9BEC30F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A833309C-0A98-4F6B-B15F-5C8F9BEC30F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A833309C-0A98-4F6B-B15F-5C8F9BEC30F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A833309C-0A98-4F6B-B15F-5C8F9BEC30F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{318EF75B-BC8A-4213-B87C-1B1175C047CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{318EF75B-BC8A-4213-B87C-1B1175C047CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{318EF75B-BC8A-4213-B87C-1B1175C047CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{318EF75B-BC8A-4213-B87C-1B1175C047CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E9A494C-0188-4C71-8DE6-48A358805FCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E9A494C-0188-4C71-8DE6-48A358805FCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E9A494C-0188-4C71-8DE6-48A358805FCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E9A494C-0188-4C71-8DE6-48A358805FCF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80335497-70F4-4A6F-B0E8-E58D84B71D69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80335497-70F4-4A6F-B0E8-E58D84B71D69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80335497-70F4-4A6F-B0E8-E58D84B71D69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80335497-70F4-4A6F-B0E8-E58D84B71D69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62C0D279-C04A-41C1-A478-441C3E2271BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62C0D279-C04A-41C1-A478-441C3E2271BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62C0D279-C04A-41C1-A478-441C3E2271BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62C0D279-C04A-41C1-A478-441C3E2271BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B0565FB-F1BF-459A-9B5B-EE1C3EA625EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B0565FB-F1BF-459A-9B5B-EE1C3EA625EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B0565FB-F1BF-459A-9B5B-EE1C3EA625EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B0565FB-F1BF-459A-9B5B-EE1C3EA625EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C0DF664-6F2E-4AE7-BFCE-3761DB977770}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C0DF664-6F2E-4AE7-BFCE-3761DB977770}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C0DF664-6F2E-4AE7-BFCE-3761DB977770}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C0DF664-6F2E-4AE7-BFCE-3761DB977770}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5BF70C09-0328-4A27-A2C7-73F1E5B9DE24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BF70C09-0328-4A27-A2C7-73F1E5B9DE24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BF70C09-0328-4A27-A2C7-73F1E5B9DE24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BF70C09-0328-4A27-A2C7-73F1E5B9DE24}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F6B35F93-64DC-40BA-84B6-904D1C1485B4} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{7B4D475F-7801-4B75-8BE9-7B13309B6D47} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{AB323D76-A55B-4BA0-B044-7CF9F54672DF} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{8F7AD794-BB80-46FD-99D4-424C631BBF1D} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{A833309C-0A98-4F6B-B15F-5C8F9BEC30F4} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{318EF75B-BC8A-4213-B87C-1B1175C047CA} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{7E9A494C-0188-4C71-8DE6-48A358805FCF} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{80335497-70F4-4A6F-B0E8-E58D84B71D69} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{62C0D279-C04A-41C1-A478-441C3E2271BE} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{4B0565FB-F1BF-459A-9B5B-EE1C3EA625EC} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+		{6C0DF664-6F2E-4AE7-BFCE-3761DB977770} = {D1FA2C5C-8209-4DF4-829E-21622F3A080A}
+		{5BF70C09-0328-4A27-A2C7-73F1E5B9DE24} = {39DA4453-975E-4095-86D1-E21F808B30AB}
+	EndGlobalSection
+EndGlobal
